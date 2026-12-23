@@ -1,0 +1,17 @@
+{
+  "obot_template_version": "1.0.0",
+  "slug": "bleach-poems-meaning",
+  "embedding_mode": "obot",
+  "embedding_model": "obot-embed",
+  "dim": 1024,
+  "normalized": true,
+  "content_hash": "9268fbf1265f4570a85c163be22741acbcd2bc57d895e0e1dd9a5a50a685870b",
+  "chunk_count": 107,
+  "shards": [
+    {
+      "file": "embeddings-000.f16.npy",
+      "rows": 107,
+      "sha256": "8fb64fb36d977547755ef3a364e5ee8c003a047b3df6d7dd194cfe9ad160d5e7"
+    }
+  ]
+}

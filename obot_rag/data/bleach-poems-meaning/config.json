@@ -1,0 +1,15 @@
+{
+  "id_field": "\uc2dc\ubb38",
+  "text_fields": ["\uc2dc\ubb38", "\uc758\ubbf8"],
+  "numeric_fields": [],
+  "filter_fields": [],
+  "display_fields": ["\uc2dc\ubb38", "\uc758\ubbf8"],
+  "doc_summary": "\ub9cc\ud654 \ube14\ub9ac\uce58(BLEACH)\uc5d0 \ub098\uc624\ub294 \uc2dc\ubb38(\u8a69\u6587) 107\uac1c\uc640 \uac01 \uc2dc\ubb38\uc758 \uc758\ubbf8 \ud574\uc124\uc744 \ub2f4\uc740 \ud45c.",
+  "default_top_k": 5,
+  "query_task": "Find Bleach poems or verses by their wording or theme and explain their meaning.",
+  "slug": "bleach-poems-meaning",
+  "document": "bleach_poems_meaning.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}

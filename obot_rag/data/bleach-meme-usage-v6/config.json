@@ -1,0 +1,15 @@
+{
+  "id_field": "\ub300\uc0ac",
+  "text_fields": ["\ub300\uc0ac", "\uc5b4\ub5a8 \ub54c \uc4f0\ub294\uc9c0"],
+  "numeric_fields": [],
+  "filter_fields": [],
+  "display_fields": ["\ub300\uc0ac", "\uc5b4\ub5a8 \ub54c \uc4f0\ub294\uc9c0"],
+  "doc_summary": "\ub9cc\ud654 \ube14\ub9ac\uce58 \uba85\ub300\uc0ac 90\uac1c\uc640 \uac01 \ub300\uc0ac\ub97c \ubc08\uc73c\ub85c \uc4f0\ub294 \uc0c1\ud669\uc744 \uc815\ub9ac\ud55c \ud45c",
+  "default_top_k": 5,
+  "query_task": "Find Bleach quotes that fit a described situation, or explain when a given quote is used as a meme.",
+  "slug": "bleach-meme-usage-v6",
+  "document": "bleach_meme_usage_v6.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}
