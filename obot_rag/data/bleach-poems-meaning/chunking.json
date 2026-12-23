@@ -1,0 +1,6 @@
+{
+  "strategy": "record",
+  "max_chars": 800,
+  "overlap": 0,
+  "record_template": "\uc2dc\ubb38: {\uc2dc\ubb38}\n\uc758\ubbf8: {\uc758\ubbf8}"
+}
